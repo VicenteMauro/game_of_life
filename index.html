@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Juego de la Vida</title>
+<style>
+canvas { border:1px solid; image-rendering: pixelated; }
+body { margin: 16px; font-family: system-ui, sans-serif; }
+</style>
+</head>
+<body>
+<h1>Juego de la Vida</h1>
+<canvas id="life" width="640" height="480"></canvas>
+<br>
+<button id="resetBtn">Reiniciar</button>
+<button onclick="resetRandom()">Aleatorio</button>
+<button onclick="resetBlinker()">Blinker</button>
+<button onclick="resetToad()">Toad</button>
+<button onclick="resetBeacon()">Beacon</button>
+<button onclick="resetGlider()">Glider</button>
+<button onclick="resetAll()">Todos</button>
+<button onclick="clearAll()">Limpiar</button>
+<p id="info">Generación: 0</p>
+<script src="js/main.js"></script>
+</body>
+</html>
+Canvas
